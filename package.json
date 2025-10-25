@@ -1,0 +1,19 @@
+{
+  "name": "ulysses-club-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for movie club management",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "googleapis": "^126.0.1",
+    "dotenv": "^16.3.1",
+    "node-schedule": "^2.1.1"
+  },
+  "keywords": ["telegram", "bot", "movie", "club"],
+  "author": "Ulysses Club",
+  "license": "MIT"
+}
